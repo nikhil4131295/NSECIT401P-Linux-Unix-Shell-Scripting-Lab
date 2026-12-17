@@ -2,7 +2,7 @@
 
 **Name:** NIKHIL </br>
 **USN:** IT25037 </br>
-**Section:** A (IT 4th Sem) </br>
+**Section:** A </br>
 **Programme:** B.Tech. Information Technology (Semester IV) </br>
 **Academic Session:** 2026–27 </br>
 **Institute:** S. B. Jain Institute of Technology, Management & Research, Nagpur </br>
