@@ -29,7 +29,8 @@ cd
 ```
 
 ## Sample Output
-Paste your actual terminal output here (or attach a screenshot file in this folder).
+
+<img width="1440" height="900" alt="Linux-Pre-Lab-NIKHIL" src="https://github.com/user-attachments/assets/4970ba69-0796-4522-8bff-460b2d7c2445" />
 
 ## Observation
 All navigation, system-information, and file-management commands executed successfully inside `~/NSECIT401P/Practical01`. Copying, renaming, listing, and selective deletion worked as expected without affecting `introduction.txt`.
