@@ -95,20 +95,20 @@ Successfully inspected and modified Linux file permissions using symbolic and nu
 
 ## Post-Lab Questions
 
-### Q24. Explain the meaning of read, write, and execute permissions.
+### Q1. Explain the meaning of read, write, and execute permissions.
 - **Read (`r` = 4):** View file contents; list filenames in a directory.
 - **Write (`w` = 2):** Modify file contents; create, rename, or delete entries inside a directory.
 - **Execute (`x` = 1):** Run a file as a program/script; enter (`cd`) a directory and access items inside it.
 
-### Q25. What is the difference between `chmod 755` and `chmod 644`?
+### Q2. What is the difference between `chmod 755` and `chmod 644`?
 - **`chmod 755` (`rwxr-xr-x`):** Owner has read, write, and execute; group and others have read and execute. Used for executable scripts, programs, and directories.
 - **`chmod 644` (`rw-r--r--`):** Owner has read and write; group and others have read-only access. Used for regular text, config, and data files.
 
-### Q26. What information is displayed by `ps -ef`?
+### Q3. What information is displayed by `ps -ef`?
 Lists all running processes (`-e`) in full format (`-f`): **UID** (owner), **PID** (process ID), **PPID** (parent process ID), **C** (CPU utilization), **STIME** (start time), **TTY** (terminal), **TIME** (cumulative CPU time), and **CMD** (command and arguments).
 
-### Q27. Why should `kill` be used carefully?
+### Q4. Why should `kill` be used carefully?
 Targeting the wrong PID can stop critical system services, interrupt other jobs, or cause unsaved data loss—especially with `kill -9` (`SIGKILL`) or `sudo`. Always verify the PID with `ps` before running `kill`.
 
-### Q28. What is a container, and how does it differ from a virtual machine?
+### Q5. What is a container, and how does it differ from a virtual machine?
 A **container** packages an app and its dependencies while sharing the host OS kernel; a **virtual machine (VM)** emulates hardware and runs its own full guest OS and kernel. Containers start faster and use far less RAM/disk, whereas VMs provide stronger OS-level isolation.
