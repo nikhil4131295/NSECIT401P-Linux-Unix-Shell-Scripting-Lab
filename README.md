@@ -11,3 +11,4 @@
 | No. | Module | Title | Folder |
 | :--- | :--- | :--- | :--- |
 | 1 | Module I | Pre-Lab: Explore the Linux Environment and Basic Commands | [Practical01](./Practical01/) |
+| 2 | Module I | Manage Files, Permissions, Processes and Basic User Information | [Practical02](./Practical02/) |
