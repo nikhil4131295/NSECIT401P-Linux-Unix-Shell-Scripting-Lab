@@ -73,9 +73,10 @@ ps -p "$PID"
 | 15 | `top` | Opened the live process and resource monitor (exited with `q`). |
 | 16 | `sleep 300 &` | Launched a harmless 300-second sleep job in the background. |
 | 17 | `PID=$!` | Stored the PID of the most recently launched background process. |
-| 18 | `echo "Started practice process with PID: $PID"` \vert{} Printed the captured PID of the background `sleep` process. \vert{} \vert{} 19 \vert{} `ps -p "$PID"` | Verified the `sleep` process was actively running under that PID. |
-| 20 | `kill "$PID"` \vert{} Sent a termination signal to stop only the practice `sleep` process. \vert{} \vert{} 21 \vert{} `ps -p "$PID"` | Displayed only column headers, confirming the process had stopped. |
-
+| 18 | `echo "Started practice process with PID: $PID"` | Printed the captured PID of the background `sleep` process. |
+| 19 | `ps -p "$PID"` | Verified the `sleep` process was actively running under that PID. |
+| 20 | `kill "$PID"` | Sent a termination signal to stop only the practice `sleep` process. |
+| 21 | `ps -p "$PID"` | Displayed only column headers, confirming the process had stopped. |
 ## Environment Note
 Executed in an OrbStack ARM64 Ubuntu Linux environment (Bash shell). Optional Docker inspection commands were skipped unless permitted in class.
 
