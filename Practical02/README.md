@@ -79,6 +79,12 @@ ps -p "$PID"
 ## Environment Note
 Executed in an OrbStack ARM64 Ubuntu Linux environment (Bash shell). Optional Docker inspection commands were skipped unless permitted in class.
 
+## Output Screenshots
+<img width="2880" height="1741" alt="SCR-20261218-nqaj" src="https://github.com/user-attachments/assets/af834c8f-a960-408d-b991-280203ed0585" />
+<img width="2880" height="1741" alt="SCR-20261218-nqct" src="https://github.com/user-attachments/assets/d5458b98-3652-4bf7-b507-bcc6b8845255" />
+<img width="2879" height="1741" alt="SCR-20261218-nqen" src="https://github.com/user-attachments/assets/b0461264-1f2e-42aa-9555-495b6bcc1d25" />
+
+
 ## Conclusion
 Successfully inspected and modified Linux file permissions using symbolic and numeric `chmod`, checked user and group details, monitored active processes, and safely started and terminated a background process using its PID.
 
