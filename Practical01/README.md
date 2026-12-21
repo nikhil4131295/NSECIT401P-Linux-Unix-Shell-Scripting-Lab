@@ -67,6 +67,10 @@ cd
 | 16 | `rm copy_of_introduction.txt` | Permanently deleted only the temporary duplicate file, keeping `introduction.txt` intact. |
 | 17 | `cd` | Returned from `Practical01` back to the home directory to close out the exercise cleanly. |
 
+## Output Screenshot 
+
+<img width="1440" height="900" alt="Linux-Pre-Lab-NIKHIL" src="https://github.com/user-attachments/assets/7df28bf2-9aae-4776-8934-7484e607aeb2" />
+
 ## Conclusion
 Successfully navigated the Linux filesystem, inspected basic user and system information, and created, viewed, copied, renamed, and selectively deleted practice files inside an isolated workspace (`~/NSECIT401P/Practical01`).
 
