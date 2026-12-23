@@ -1,0 +1,7 @@
+E101, Asha, IT, 45000
+E102, Rohan, HR, 38000
+E103, Meera, IT, 52000
+E104, Arjun, Sales, 41000
+E105, Neha, IT, 48000
+E106, Kabir, HR, 39000
+E107, Meera, IT, 52000
