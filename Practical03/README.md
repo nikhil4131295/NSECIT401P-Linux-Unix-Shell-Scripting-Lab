@@ -97,20 +97,20 @@ rm temp_it.txt temp_it_names.txt
 
 ## Post-Lab Questions
 
-### Q37. What is the purpose of a pipe (`|`)?
+### Q1. What is the purpose of a pipe (`|`)?
 A pipe (`|`) connects the standard output of one command directly to the standard input of the next command. It lets you chain multiple utilities into a single workflow without creating intermediate temporary files (for example, `grep ', IT,' employees.txt | cut -d',' -f2`).
 
-### Q38. Differentiate between `>` and `>>` redirection.
+### Q2. Differentiate between `>` and `>>` redirection.
 - **`>`** redirects command output to a file by creating it if it does not exist, or **overwriting** its existing contents if it already does (e.g., `> it_employees.txt`).
 - **`>>`** redirects command output by **appending** it to the end of the file while preserving all previous contents.
 
-### Q39. Why is `sort` commonly used before `uniq`?
+### Q3. Why is `sort` commonly used before `uniq`?
 `uniq` only detects and collapses **adjacent** duplicate lines. Running `sort` first (e.g., `cut -d',' -f3 employees.txt | sort | uniq -c`) groups identical lines next to each other so `uniq` can accurately filter or count every duplicate in the file.
 
-### Q40. What is the purpose of the `-d` option in `cut`?
+### Q4. What is the purpose of the `-d` option in `cut`?
 `-d` sets the **field delimiter** character used to split each line into columns instead of the default tab character. In this practical, `cut -d',' -f2` uses the comma (`,`) delimiter to extract the employee name column.
 
-### Q41. How can `grep` be used for case-insensitive searching?
+### Q5. How can `grep` be used for case-insensitive searching?
 Pass the **`-i`** flag to `grep` (e.g., `grep -i ', it,' employees.txt`). This ignores letter casing so `IT`, `it`, `It`, and `iT` all match.
 
 ## Conclusion
