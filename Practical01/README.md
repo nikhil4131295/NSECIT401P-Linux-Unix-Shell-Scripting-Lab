@@ -78,23 +78,23 @@ Successfully navigated the Linux filesystem, inspected basic user and system inf
 
 ## Pre-Lab & Post-Lab Questions
 
-### Q9. What is a shell? How is it different from the Linux kernel?
+### Q1. What is a shell? How is it different from the Linux kernel?
 The **shell** (e.g., Bash) is the command-line interpreter that accepts user commands and translates them into requests. The **kernel** is the core of the OS that directly manages hardware resources (CPU, memory, storage, I/O) and executes those requests.
 
-### Q10. What is the purpose of the `pwd` command?
+### Q2. What is the purpose of the `pwd` command?
 `pwd` (*print working directory*) outputs the full absolute path of the directory you are currently working in.
 
-### Q11. Differentiate between an absolute path and a relative path.
+### Q3. Differentiate between an absolute path and a relative path.
 An **absolute path** starts from the root directory `/` and specifies the exact location regardless of where you are (e.g., `/home/ubuntu/NSECIT401P/Practical01`). A **relative path** is resolved from your current working directory (e.g., `Practical01/introduction.txt`).
 
-### Q12. What is the use of the `ls -l` command?
+### Q4. What is the use of the `ls -l` command?
 `ls -l` displays directory contents in **long listing format**, showing file type and permissions, link count, owner, group, file size in bytes, last-modified timestamp, and filename.
 
-### Q13. Which command displays hidden files?
+### Q5. Which command displays hidden files?
 `ls -a` displays hidden files and directories (entries whose names start with a dot `.`); combining it as `ls -la` adds detailed metadata.
 
-### Q14. What is the difference between `cp` and `mv`?
+### Q6. What is the difference between `cp` and `mv`?
 `cp` creates a duplicate copy of a file or directory while keeping the source intact. `mv` moves a file to another location or renames it without leaving a duplicate behind.
 
-### Q15. Why should students practise file deletion only inside a dedicated directory?
+### Q7. Why should students practise file deletion only inside a dedicated directory?
 In Linux, `rm` deletes files permanently without moving them to a Trash/Recycle Bin. Working inside an isolated practice folder prevents accidentally erasing personal or critical system files.
