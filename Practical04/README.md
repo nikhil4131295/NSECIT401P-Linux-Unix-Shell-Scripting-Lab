@@ -86,6 +86,11 @@ cat marks.csv
 ## Source Data Integrity Check (Step 49)
 Because neither `sed -i` nor in-place redirection onto the input files was used, both `server.log` (all 5 original entries, unchanged `INFO` and `WARNING` lines) and `marks.csv` (header + all 5 student records) remained completely unmodified after generating `it_report.txt`.
 
+## Output Screenshots
+
+<img width="1440" height="681" alt="SCR-20261225-nchw" src="https://github.com/user-attachments/assets/4a142268-bd80-4af9-a195-e4c9a92c3d19" />
+<img width="2875" height="1673" alt="SCR-20261225-ncej" src="https://github.com/user-attachments/assets/b632e935-d96f-47d3-bb94-ad886834a1d0" />
+
 ## Conclusion
 Successfully filtered, substituted, and excluded log lines using `sed`, extracted CSV columns, computed the average marks (`74.2`) and error count (`2`) using `awk`, generated `it_report.txt`, and confirmed both source files stayed intact.
 
@@ -93,19 +98,19 @@ Successfully filtered, substituted, and excluded log lines using `sed`, extracte
 
 ## Post-Lab Questions
 
-### Q50. What is the difference between `sed` and `awk`?
+### Q1. What is the difference between `sed` and `awk`?
 **`sed`** is a lightweight stream editor designed primarily for line-based search, deletion, insertion, and text substitution (`s/old/new/g`). **`awk`** is a full pattern-scanning and data-processing language built for structured fields/columns, conditionals, variables, arithmetic calculations, and formatted reports.
 
-### Q51. What does `-F','` specify in `awk`?
+### Q2. What does `-F','` specify in `awk`?
 `-F','` sets the input field separator (`FS`) to a comma (`,`) instead of the default whitespace, allowing `awk` to split CSV lines into fields (`$1`, `$2`, `$3`, etc.). *(When fields include spaces after commas, `-F', *'` strips the trailing spaces too.)*
 
-### Q52. What is the purpose of `NR` in `awk`?
+### Q3. What is the purpose of `NR` in `awk`?
 `NR` (*Number of Records*) stores the current line number being processed. In this practical, `NR>1` skips the CSV header line (`Roll, Name, Department, Marks`) so only student rows are printed or averaged.
 
-### Q53. How does `sed -n` differ from `sed` without `-n`?
+### Q4. How does `sed -n` differ from `sed` without `-n`?
 Without `-n`, `sed` automatically prints **every** input line after applying its editing command. With `-n`, automatic printing is suppressed so only lines explicitly printed with the `p` command (e.g., `sed -n '/ERROR/p' server.log`) appear in the output.
 
-### Q54. Write an `awk` expression to display records where marks are greater than 75.
+### Q5. Write an `awk` expression to display records where marks are greater than 75.
 ```bash
 awk -F', *' 'NR>1 && $4 > 75' marks.csv
 ```
