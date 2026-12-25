@@ -1,0 +1,5 @@
+2026-12-01 INFO Login successful for user1
+2026-12-01 ERROR Disk space low on serverA
+2026-12-02 INFO Backup completed
+2026-12-02 WARNING High memory usage
+2026-12-03 ERROR Application failed to start
