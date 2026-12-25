@@ -88,8 +88,8 @@ Because neither `sed -i` nor in-place redirection onto the input files was used,
 
 ## Output Screenshots
 
-<img width="1440" height="681" alt="SCR-20261225-nchw" src="https://github.com/user-attachments/assets/4a142268-bd80-4af9-a195-e4c9a92c3d19" />
 <img width="2875" height="1673" alt="SCR-20261225-ncej" src="https://github.com/user-attachments/assets/b632e935-d96f-47d3-bb94-ad886834a1d0" />
+<img width="1440" height="681" alt="SCR-20261225-nchw" src="https://github.com/user-attachments/assets/4a142268-bd80-4af9-a195-e4c9a92c3d19" />
 
 ## Conclusion
 Successfully filtered, substituted, and excluded log lines using `sed`, extracted CSV columns, computed the average marks (`74.2`) and error count (`2`) using `awk`, generated `it_report.txt`, and confirmed both source files stayed intact.
